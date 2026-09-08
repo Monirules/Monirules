@@ -6,7 +6,7 @@
 <h1 align="center">Monirul Islam Mahmud</h1>
 <h3 align="center"> Researcher | Eficient LLM, VLM and AI for Security</h3>
 <br><br>
-<img align="right" width="430" src="https://media1.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"
+<img align="right" width="410" src="https://media1.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"
 <p align="left"> <a href="https://twitter.com/mahmud_monirul" target="blank"><img src="https://img.shields.io/twitter/follow/mahmud_monirul?logo=twitter&style=for-the-badge" alt="mahmud_monirul" /></a> </p>
 
 - 📌 Ph.D. in Computer Science at **University of Cincinnati, Ohio**.
