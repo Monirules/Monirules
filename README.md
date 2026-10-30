@@ -11,7 +11,7 @@
 
 - 📌 Ph.D. in Computer Science at **University of Cincinnati, Ohio**.
 - 📌 M.Sc. in Computer Science at **Fordham University, New York**.
-- 💻 Working as a **Research Assistant** at **[CHO Lab](https://clinicallinguistics.notion.site/)** and  **[Zhan Lab](https://researchdirectory.uc.edu/p/zhanjt)**.
+- 💻 Working as a **Research Assistant** at **[CHO Lab](https://clinicallinguistics.notion.site/)** and  **[Zhan Lab](https://cincysi.si/)**.
 - 🚀 Working on the project "Steering-Vector Enhanced LLM Agents for Realistic Digital Twins" at **University of Pennsylvania (Ivy League)**.
 - 💻 Worked at **Design Inclusion & Access Lab (DIAL)** as **Research Assistant**.
 
